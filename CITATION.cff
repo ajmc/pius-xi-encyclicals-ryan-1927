@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this text, please cite it as below, and cite the original book as well."
+title: "The Encyclicals of Pius XI, translated by James H. Ryan (1927): a corrected text from three scans"
+type: dataset
+authors:
+  - family-names: McAlorum
+    given-names: Andrew
+    orcid: "https://orcid.org/0009-0001-0877-2043"
+license: CC0-1.0
+repository-code: "https://github.com/ajmc/pius-xi-encyclicals-ryan-1927"
+url: "https://wayofsaints.com"
+keywords:
+  - Catholic
+  - Pius XI
+  - transcription
+  - OCR
+  - public domain
+  - digital humanities
