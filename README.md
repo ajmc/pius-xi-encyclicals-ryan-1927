@@ -1,5 +1,7 @@
 # The Encyclicals of Pius XI, translated by James H. Ryan (1927): a corrected text from three scans
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762105.svg)](https://doi.org/10.5281/zenodo.24762105)
+
 The first nine encyclicals of Pope Pius XI (1922–1926), in the translation of James H. Ryan of the Catholic University of America, with his introduction on the Pope's life and the opening years of his pontificate:
 
 - *Ubi Arcano* (1922), on the peace of Christ in the kingdom of Christ;
@@ -72,7 +74,7 @@ Spelling, capitals and punctuation are the book's.
 
 ## How to cite
 
-Use "Cite this repository" on GitHub, or the DOI on the release's Zenodo page. Please cite the original book as
+Use "Cite this repository" on GitHub, or the DOI [10.5281/zenodo.24762105](https://doi.org/10.5281/zenodo.24762105), which always leads to the latest version (this first release, v0.1, is [10.5281/zenodo.24762106](https://doi.org/10.5281/zenodo.24762106)). Please cite the original book as
 well, as given under Source.
 
 ## Corrections
